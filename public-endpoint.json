@@ -1,9 +1,10 @@
 {
-  "publicBase": "https://hgvyo-115-190-67-243.run.pinggy-free.link",
+  "publicBase": "https://gxaaf-115-190-67-243.run.pinggy-free.link",
   "fallbacks": [
+    "https://hgvyo-115-190-67-243.run.pinggy-free.link",
     "https://hlpzs-180-184-45-21.run.pinggy-free.link",
     "https://0cfca296ac9c21.app.lhr.life"
   ],
-  "updatedAt": "2026-12-03T15:12:59Z",
+  "updatedAt": "2026-12-03T15:48:12Z",
   "note": "Free tunnel endpoint; updated automatically when the tunnel restarts."
 }
