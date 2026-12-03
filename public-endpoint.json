@@ -1,0 +1,8 @@
+{
+  "publicBase": "https://hlpzs-180-184-45-21.run.pinggy-free.link",
+  "fallbacks": [
+    "https://0cfca296ac9c21.app.lhr.life"
+  ],
+  "updatedAt": "2026-12-03T15:10:00Z",
+  "note": "Free tunnel endpoint; updated when the tunnel restarts."
+}
