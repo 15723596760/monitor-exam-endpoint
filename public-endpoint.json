@@ -1,10 +1,6 @@
 {
-  "publicBase": "https://qwvsix6ydkenjxk4fxflabumsy.srv.us",
-  "fallbacks": [
-    "https://gxaaf-115-190-67-243.run.pinggy-free.link",
-    "https://hgvyo-115-190-67-243.run.pinggy-free.link",
-    "https://hlpzs-180-184-45-21.run.pinggy-free.link"
-  ],
-  "updatedAt": "2026-12-03T16:04:05Z",
+  "publicBase": "https://miqvqqgzwmkdkxwgmovlpxuhia.srv.us",
+  "fallbacks": [],
+  "updatedAt": "2026-12-14T03:30:00Z",
   "note": "Free tunnel endpoint; updated automatically when the tunnel restarts."
 }
